@@ -1,0 +1,4 @@
+interface:
+  display_name: "文献阅读与汇报 PPT"
+  short_description: "三种模式结合原图讲清研究思路，支持补充材料与代码深读，并制作简洁的文献汇报 PPT"
+  default_prompt: "使用 $paper-design-reading 帮我阅读文献或制作汇报 PPT：阅读时选择三种模式并保留进度，制作时按研究思路用原图完成简洁的 PPTX。"

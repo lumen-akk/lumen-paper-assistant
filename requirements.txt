@@ -1,0 +1,6 @@
+# Python 3.11+ is required by the bundled scripts.
+# PDF cropping and raster-image inspection dependencies.
+# Versions are intentionally not constrained without compatibility evidence.
+# See requirements-tested.txt and VALIDATION.md for the versions actually checked.
+PyMuPDF
+Pillow

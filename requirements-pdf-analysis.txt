@@ -1,0 +1,4 @@
+# Optional: PDF native-raster analysis in addition to the base tools.
+# Without pypdf, cropping remains available and source quality is marked unknown.
+-r requirements.txt
+pypdf

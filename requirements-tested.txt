@@ -1,0 +1,6 @@
+# Snapshot of packages used in the recorded validation, not a compatibility range.
+# Fresh Python 3.14.7 virtual environment on Windows, including optional PDF analysis.
+# See VALIDATION.md for the different validation scopes of the recorded environments.
+PyMuPDF==2.2
+Pillow==13.0.0
+pypdf==7.3.0
