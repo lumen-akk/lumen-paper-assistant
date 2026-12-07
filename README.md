@@ -206,6 +206,6 @@ lumen-paper-assistant/
 - [版本说明](CHANGELOG.md)：本次发布内容和版本记录。
 - [验证说明](VALIDATION.md)：实际检查范围及尚未验证的能力。
 - [来源与致谢](NOTICE.md)：设计方法、参考来源与第三方说明。
-- [MIT 许可证](LICENSE)：Copyright © 2026 Lumen（路明）。本项目代码与文档采用 MIT；第三方依赖与资料遵循各自许可，具体说明见 [NOTICE.md](NOTICE.md)。
+- [MIT 许可证](LICENSE)：Copyright © 2026 Lumen。本项目代码与文档采用 MIT；第三方依赖与资料遵循各自许可，具体说明见 [NOTICE.md](NOTICE.md)。
 
 反馈问题时，请提供所用技能版本、宿主与系统、触发步骤、错误信息或预期结果。涉及论文和个人文件时，尽量提供可公开的最小示例。

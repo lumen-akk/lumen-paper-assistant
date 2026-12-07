@@ -1,0 +1,33 @@
+# Local credentials; keep deliberately provided example configuration files.
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+
+# Python environments and generated caches.
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Locally installed JavaScript dependencies.
+node_modules/
+
+# Reading sessions: default directory used by scripts/reading_state.py.
+paper-reading-cache/
+
+# Generated project outputs; source assets are not excluded by extension.
+/output/
+/outputs/
+/build/
+/dist/
+/logs/
+
+# Operating-system metadata.
+.DS_Store
+Thumbs.db
+Desktop.ini
